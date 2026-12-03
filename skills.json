@@ -1,0 +1,79 @@
+{
+  "name": "Alecs-Agent-Skills",
+  "maintainer": "alecssdeveloper1",
+  "updated": "2026-12-03",
+  "skills": [
+    {
+      "id": "heydamir-unslop",
+      "url": "https://github.com/heydamir/unslop",
+      "title": "unslop",
+      "owner": "heydamir",
+      "tags": ["unslop", "ui", "claude"],
+      "note_ro": "Transformă UI vibecoded / AI-looking într-o interfață proiectată.",
+      "note_en": "Turns vibecoded, AI-looking UI into a designed interface."
+    },
+    {
+      "id": "logo-design-skill",
+      "url": "https://github.com/kaankiziltug/logo-design-skill",
+      "title": "logo-design-skill",
+      "owner": "kaankiziltug",
+      "tags": ["logo", "svg", "branding", "claude", "codex", "gemini-cli"],
+      "note_ro": "Skill complet de logo: principii, proces, SVG, testare, 1400+ referințe.",
+      "note_en": "Full logo-design skill: principles, process, SVG, testing, 1,400+ refs."
+    },
+    {
+      "id": "vercel-labs-skills",
+      "url": "https://github.com/vercel-labs/skills",
+      "title": "skills",
+      "owner": "vercel-labs",
+      "tags": ["cli", "npx", "agent-skills"],
+      "note_ro": "Tool open-source pentru agent skills — npx skills.",
+      "note_en": "Open agent skills tool — npx skills."
+    },
+    {
+      "id": "kpeguero16-skills",
+      "url": "https://github.com/Kpeguero16/skills",
+      "title": "skills",
+      "owner": "Kpeguero16",
+      "tags": ["daily", "unslop", "swarms", "claude", "codex"],
+      "note_ro": "Skill-uri de zi cu zi + unslop pentru writing-ul agenților.",
+      "note_en": "Day-to-day skills + unslop for agent writing."
+    },
+    {
+      "id": "unslop-anything",
+      "url": "https://github.com/anjamjaved/unslop-anything",
+      "title": "unslop-anything",
+      "owner": "anjamjaved",
+      "tags": ["unslop"],
+      "note_ro": "Variantă / extensie unslop.",
+      "note_en": "Unslop variant / extension."
+    },
+    {
+      "id": "mr-skills",
+      "url": "https://github.com/goredn07-crypto/MR.Skills",
+      "title": "MR.Skills",
+      "owner": "goredn07-crypto",
+      "tags": ["superpowers", "superdesign", "unslop", "ui"],
+      "note_ro": "Pachet unificat: Superpowers + Superdesign + Unslop Anything + Unslop.",
+      "note_en": "Unified pack: Superpowers + Superdesign + Unslop Anything + Unslop."
+    },
+    {
+      "id": "pinguxx-skills",
+      "url": "https://github.com/pinguxx/skills",
+      "title": "skills",
+      "owner": "pinguxx",
+      "tags": ["review", "rust", "js", "architecture", "unslop"],
+      "note_ro": "Planning, review JS/Web & Rust, arhitectură, UI craft, unslop, release.",
+      "note_en": "Planning, JS/Web & Rust review, architecture, UI craft, unslop, release."
+    },
+    {
+      "id": "theclaymethod-unslop",
+      "url": "https://github.com/theclaymethod/unslop",
+      "title": "unslop",
+      "owner": "theclaymethod",
+      "tags": ["unslop", "writing"],
+      "note_ro": "Skill care de-AI-uiește writing-ul.",
+      "note_en": "Agent skill to de-AI your writing."
+    }
+  ]
+}
